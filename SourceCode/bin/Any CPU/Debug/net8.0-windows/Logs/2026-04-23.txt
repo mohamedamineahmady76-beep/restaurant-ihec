@@ -1,0 +1,284 @@
+[2026-04-23 15:31:14] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-23 15:33:18] [INFO] Utilisateur créé - wala riahi (Etudiant)
+[2026-04-23 15:34:09] [INFO] Menu créé - 25/04/2026 - testb
+[2026-04-23 15:35:19] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-23 15:37:38] [INFO] Connexion réussie: Raouf HAOUARI (Etudiant)
+[2026-04-23 15:37:49] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:37:49] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:42:15] [INFO] Connexion réussie: Raouf HAOUARI (Etudiant)
+[2026-04-23 15:42:19] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:42:19] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:42:37] [ERROR] Erreur ExecuteStoredProcedure
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-23 15:42:37] [ERROR] Erreur lors de la création d'une réservation
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-23 15:42:37] [ERROR] Erreur lors de la réservation d'un repas
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:42:40] [ERROR] Erreur ExecuteStoredProcedure
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-23 15:42:40] [ERROR] Erreur lors de la création d'une réservation
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-23 15:42:40] [ERROR] Erreur lors de la réservation d'un repas
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:42:42] [ERROR] Erreur ExecuteStoredProcedure
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-23 15:42:42] [ERROR] Erreur lors de la création d'une réservation
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-23 15:42:42] [ERROR] Erreur lors de la réservation d'un repas
+Vous avez déjà une réservation pour cette date.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:45:15] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:45:15] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:46:54] [INFO] Connexion réussie: Mohamed BEN AÏSSA (Personnel)
+[2026-04-23 15:50:16] [INFO] Connexion réussie: Raouf HAOUARI (Etudiant)
+[2026-04-23 15:50:21] [INFO] Réservation annulée - ID: 26
+[2026-04-23 15:50:25] [ERROR] Erreur ExecuteStoredProcedure
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 9).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-23 15:50:25] [ERROR] Erreur lors de la création d'une réservation
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 9).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-23 15:50:25] [ERROR] Erreur lors de la réservation d'un repas
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 9).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:50:46] [INFO] Réservation annulée - ID: 25
+[2026-04-23 15:51:12] [INFO] Connexion réussie: Mohamed BEN AÏSSA (Personnel)
+[2026-04-23 15:54:06] [INFO] Connexion réussie: Mohamed BEN AÏSSA (Personnel)
+[2026-04-23 15:54:45] [INFO] Connexion réussie: Raouf HAOUARI (Etudiant)
+[2026-04-23 15:54:58] [ERROR] Erreur ExecuteStoredProcedure
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 7).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-23 15:54:58] [ERROR] Erreur lors de la création d'une réservation
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 7).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-23 15:54:58] [ERROR] Erreur lors de la réservation d'un repas
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (4, 7).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:57:18] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:57:18] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:57:26] [INFO] Réservation annulée - ID: 29
+[2026-04-23 15:57:28] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:57:28] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:57:41] [INFO] Réservation annulée - ID: 30
+[2026-04-23 15:57:43] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 15:57:43] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 15:59:57] [INFO] Connexion réussie: Raouf HAOUARI (Etudiant)
+[2026-04-23 16:00:10] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 16:00:10] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 16:00:23] [INFO] Réservation annulée - ID: 31
+[2026-04-23 16:00:32] [INFO] Réservation annulée - ID: 32
+[2026-04-23 16:00:34] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 16:00:34] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 16:00:41] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 16:00:41] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-23 16:01:05] [INFO] Réservation annulée - ID: 34
+[2026-04-23 16:01:08] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-23 16:01:08] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56

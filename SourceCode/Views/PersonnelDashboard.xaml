@@ -1,0 +1,131 @@
+<Window x:Class="RestaurantIHEC.Views.PersonnelDashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="clr-namespace:RestaurantIHEC.ViewModels"
+        xmlns:converters="clr-namespace:RestaurantIHEC.Utils.Converters"
+        Title="Dashboard Personnel - Restaurant IHEC"
+        Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F5F5">
+
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibilityConverter"/>
+        <converters:InverseBooleanToVisibilityConverter x:Key="InverseBooleanToVisibilityConverter"/>
+    </Window.Resources>
+
+    <Window.DataContext>
+        <vm:PersonnelDashboardViewModel/>
+    </Window.DataContext>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>   <!-- Header -->
+            <RowDefinition Height="*"/>    <!-- Contenu -->
+        </Grid.RowDefinitions>
+
+        <!-- Header -->
+        <Border Grid.Row="0" Background="White" BorderBrush="#E0E0E0" BorderThickness="0,0,0,1" Padding="20">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock Text="👨‍🍳 Personnel de Cuisine" FontSize="18" FontWeight="Bold" Foreground="#333"/>
+                    <TextBlock Text=" - " FontSize="18" Foreground="#999"/>
+                    <TextBlock Text="{Binding UserFullName}" FontSize="18" Foreground="#5B5FCF" FontWeight="SemiBold"/>
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal">
+                    <Button Content="🔄 Rafraîchir"
+                            Command="{Binding RefreshCommand}"
+                            Height="35" Padding="15,0" Margin="0,0,10,0"
+                            Background="#2196F3" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+                    <Button Content="🚪 Déconnexion"
+                            Command="{Binding LogoutCommand}"
+                            Height="35" Padding="15,0"
+                            Background="#E74C3C" Foreground="White" BorderThickness="0" Cursor="Hand"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Contenu -->
+        <Grid Grid.Row="1" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="350"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Menu du Jour & Résumé -->
+            <StackPanel Grid.Column="0" Margin="0,0,10,0">
+                <!-- Résumé Stats -->
+                <Border Background="#5B5FCF" CornerRadius="8" Padding="20" Margin="0,0,0,20">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Text="TOTAL RÉSERVATIONS" Foreground="White" FontSize="12" FontWeight="Bold" Opacity="0.8" HorizontalAlignment="Center"/>
+                        <TextBlock Text="{Binding TotalReservations}" Foreground="White" FontSize="48" FontWeight="Bold" HorizontalAlignment="Center"/>
+                        <TextBlock Text="Repas à préparer pour aujourd'hui" Foreground="White" FontSize="12" HorizontalAlignment="Center" Opacity="0.9"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Détails Menu -->
+                <Border Background="White" CornerRadius="8" Padding="20" BorderBrush="#E0E0E0" BorderThickness="1">
+                    <StackPanel>
+                        <TextBlock Text="📋 Menu du Jour" FontSize="16" FontWeight="Bold" Foreground="#333" Margin="0,0,0,15"/>
+                        
+                        <StackPanel Visibility="{Binding HasMenu, Converter={StaticResource BooleanToVisibilityConverter}}">
+                            <TextBlock Text="Plat Principal:" FontSize="12" Foreground="#666" Margin="0,0,0,2"/>
+                            <TextBlock Text="{Binding MenuDuJour.PlatPrincipal}" FontSize="14" FontWeight="SemiBold" Foreground="#333" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Dessert:" FontSize="12" Foreground="#666" Margin="0,0,0,2"/>
+                            <TextBlock Text="{Binding MenuDuJour.Dessert}" FontSize="14" FontWeight="SemiBold" Foreground="#333" TextWrapping="Wrap" Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Boisson:" FontSize="12" Foreground="#666" Margin="0,0,0,2"/>
+                            <TextBlock Text="{Binding MenuDuJour.Boisson}" FontSize="14" FontWeight="SemiBold" Foreground="#333" Margin="0,0,0,10"/>
+                        </StackPanel>
+
+                        <TextBlock Text="⚠️ Aucun menu défini pour aujourd'hui." 
+                                 Visibility="{Binding HasMenu, Converter={StaticResource InverseBooleanToVisibilityConverter}}"
+                                 Foreground="#E74C3C" FontStyle="Italic"/>
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+            <!-- Liste des Réservations -->
+            <Border Grid.Column="1" Background="White" CornerRadius="8" BorderBrush="#E0E0E0" BorderThickness="1">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Text="👥 Liste des Étudiants" FontSize="16" FontWeight="Bold" Foreground="#333" Padding="20"/>
+
+                    <DataGrid Grid.Row="1" 
+                              ItemsSource="{Binding ReservationsDuJour}"
+                              AutoGenerateColumns="False"
+                              CanUserAddRows="False"
+                              IsReadOnly="True"
+                              Background="Transparent"
+                              BorderThickness="0"
+                              RowHeight="40">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="Heure" Binding="{Binding DateReservation, StringFormat=HH:mm}" Width="80"/>
+                            <DataGridTextColumn Header="Étudiant" Binding="{Binding Utilisateur.NomComplet}" Width="*"/>
+                            <DataGridTextColumn Header="Email" Binding="{Binding Utilisateur.Email}" Width="2*"/>
+                            <DataGridTextColumn Header="Statut" Binding="{Binding Statut}" Width="100"/>
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </Border>
+        </Grid>
+        
+        <!-- Loading -->
+        <Border Grid.RowSpan="2" Background="#80000000" Visibility="{Binding IsLoading, Converter={StaticResource BoolToVisibilityConverter}}">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <ProgressBar IsIndeterminate="True" Width="200" Height="4" Foreground="#5B5FCF"/>
+                <TextBlock Text="Chargement des données..." Foreground="White" Margin="0,10,0,0" HorizontalAlignment="Center"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

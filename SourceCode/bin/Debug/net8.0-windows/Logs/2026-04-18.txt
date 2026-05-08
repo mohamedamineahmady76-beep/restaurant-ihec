@@ -1,0 +1,454 @@
+[2026-04-18 02:25:36] [ERROR] Erreur ExecuteQuery
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+[2026-04-18 02:25:36] [ERROR] Erreur lors de la récupération d'utilisateur par email
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+[2026-04-18 02:25:36] [ERROR] Erreur lors de l'authentification
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+   at RestaurantIHEC.BLL.AuthenticationService.Login(String email, String motDePasse) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\AuthenticationService.cs:line 44
+[2026-04-18 02:25:39] [ERROR] Erreur ExecuteQuery
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+[2026-04-18 02:25:39] [ERROR] Erreur lors de la récupération d'utilisateur par email
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+[2026-04-18 02:25:39] [ERROR] Erreur lors de l'authentification
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+   at RestaurantIHEC.BLL.AuthenticationService.Login(String email, String motDePasse) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\AuthenticationService.cs:line 44
+[2026-04-18 02:25:59] [ERROR] Erreur ExecuteQuery
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+[2026-04-18 02:25:59] [ERROR] Erreur lors de la récupération d'utilisateur par email
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+[2026-04-18 02:25:59] [ERROR] Erreur lors de l'authentification
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.SqlClient.SqlInternalConnectionTds..ctor(DbConnectionPoolIdentity identity, SqlConnectionString connectionOptions, SqlCredential credential, Object providerInfo, String newPassword, SecureString newSecurePassword, Boolean redirectedUserInstance, SqlConnectionString userConnectionOptions, SessionData reconnectSessionData, Boolean applyTransientFaultHandling, String accessToken)
+   at System.Data.SqlClient.SqlConnectionFactory.CreateConnection(DbConnectionOptions options, DbConnectionPoolKey poolKey, Object poolGroupProviderInfo, DbConnectionPool pool, DbConnection owningConnection, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionFactory.CreatePooledConnection(DbConnectionPool pool, DbConnection owningObject, DbConnectionOptions options, DbConnectionPoolKey poolKey, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionPool.CreateObject(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.UserCreateRequest(DbConnection owningObject, DbConnectionOptions userOptions, DbConnectionInternal oldConnection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+   at RestaurantIHEC.BLL.AuthenticationService.Login(String email, String motDePasse) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\AuthenticationService.cs:line 44
+[2026-04-18 02:25:59] [ERROR] Erreur ExecuteQuery
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+[2026-04-18 02:25:59] [ERROR] Erreur lors de la récupération d'utilisateur par email
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+[2026-04-18 02:25:59] [ERROR] Erreur lors de l'authentification
+A network-related or instance-specific error occurred while establishing a connection to SQL Server. The server was not found or was not accessible. Verify that the instance name is correct and that SQL Server is configured to allow remote connections. (provider: SQL Network Interfaces, error: 26 - Error Locating Server/Instance Specified)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, UInt32 waitForMultipleObjectsTimeout, Boolean allowCreate, Boolean onlyOneCheckConnection, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionPool.TryGetConnection(DbConnection owningObject, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionFactory.TryGetConnection(DbConnection owningConnection, TaskCompletionSource`1 retry, DbConnectionOptions userOptions, DbConnectionInternal oldConnection, DbConnectionInternal& connection)
+   at System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.ProviderBase.DbConnectionClosed.TryOpenConnection(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   at System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   at System.Data.SqlClient.SqlConnection.Open()
+   at System.Data.Common.DbDataAdapter.FillInternal(DataSet dataset, DataTable[] datatables, Int32 startRecord, Int32 maxRecords, String srcTable, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable[] dataTables, Int32 startRecord, Int32 maxRecords, IDbCommand command, CommandBehavior behavior)
+   at System.Data.Common.DbDataAdapter.Fill(DataTable dataTable)
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteQuery(String commandText, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 110
+   at RestaurantIHEC.DAL.UtilisateurRepository.GetByEmail(String email) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 104
+   at RestaurantIHEC.BLL.AuthenticationService.Login(String email, String motDePasse) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\AuthenticationService.cs:line 44
+[2026-04-18 02:42:44] [WARNING] Utilisateur non trouvé: admin@ihec.tn
+[2026-04-18 02:45:02] [WARNING] Utilisateur non trouvé: admin@ihec.tn
+[2026-04-18 02:45:03] [WARNING] Utilisateur non trouvé: admin@ihec.tn
+[2026-04-18 02:45:19] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 02:49:22] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 02:49:50] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 03:00:13] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 03:06:18] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 03:06:41] [ERROR] Erreur ExecuteStoredProcedure
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-18 03:06:41] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+[2026-04-18 03:06:41] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+   at RestaurantIHEC.BLL.UtilisateurService.CreateUtilisateur(String nom, String prenom, String email, String motDePasse, String role) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\UtilisateurService.cs:line 62
+[2026-04-18 03:06:47] [ERROR] Erreur ExecuteStoredProcedure
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-18 03:06:47] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+[2026-04-18 03:06:47] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+   at RestaurantIHEC.BLL.UtilisateurService.CreateUtilisateur(String nom, String prenom, String email, String motDePasse, String role) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\UtilisateurService.cs:line 62
+[2026-04-18 03:08:04] [ERROR] Erreur ExecuteStoredProcedure
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-18 03:08:04] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+[2026-04-18 03:08:04] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+   at RestaurantIHEC.BLL.UtilisateurService.CreateUtilisateur(String nom, String prenom, String email, String motDePasse, String role) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\UtilisateurService.cs:line 62
+[2026-04-18 03:08:31] [ERROR] Erreur ExecuteStoredProcedure
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-18 03:08:31] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+[2026-04-18 03:08:31] [ERROR] Erreur lors de la création d'utilisateur
+Le rôle spécifié est invalide.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.UtilisateurRepository.Create(Utilisateur utilisateur) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\UtilisateurRepository.cs:line 38
+   at RestaurantIHEC.BLL.UtilisateurService.CreateUtilisateur(String nom, String prenom, String email, String motDePasse, String role) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\UtilisateurService.cs:line 62
+[2026-04-18 03:11:22] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 03:11:39] [INFO] Utilisateur créé - gfh ghjk (Personnel)
+[2026-04-18 03:18:18] [INFO] Connexion réussie: Système ADMIN (Admin)
+[2026-04-18 03:18:45] [INFO] Menu créé - 01/05/2026 - tyu
+[2026-04-18 03:20:41] [WARNING] Mot de passe incorrect pour: raouf.haouari@ihec.edu.tn
+[2026-04-18 03:22:20] [INFO] Connexion réussie: Hana MAKHLOUF (Etudiant)
+[2026-04-18 03:22:20] [ERROR] Erreur lors de la récupération des réservations d'un utilisateur
+Column 'UtilisateurId' does not belong to table .
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at RestaurantIHEC.DAL.ReservationRepository.MapRowToReservation(DataRow row) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 207
+   at RestaurantIHEC.DAL.ReservationRepository.GetByUtilisateur(Int32 utilisateurId, String statut) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 96
+[2026-04-18 03:22:20] [ERROR] Erreur lors de la récupération de l'historique
+Column 'UtilisateurId' does not belong to table .
+   at System.Data.DataRow.GetDataColumn(String columnName)
+   at System.Data.DataRow.get_Item(String columnName)
+   at RestaurantIHEC.DAL.ReservationRepository.MapRowToReservation(DataRow row) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 207
+   at RestaurantIHEC.DAL.ReservationRepository.GetByUtilisateur(Int32 utilisateurId, String statut) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 96
+   at RestaurantIHEC.BLL.ReservationService.GetHistoriqueEtudiant(Int32 utilisateurId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 117
+[2026-04-18 03:25:37] [INFO] Connexion réussie: Hana MAKHLOUF (Etudiant)
+[2026-04-18 03:25:46] [ERROR] Erreur lors de la création d'une réservation
+Unable to cast object of type 'System.DBNull' to type 'System.Int32'.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 34
+[2026-04-18 03:25:46] [ERROR] Erreur lors de la réservation d'un repas
+Unable to cast object of type 'System.DBNull' to type 'System.Int32'.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 34
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-18 03:28:13] [INFO] Connexion réussie: Hana MAKHLOUF (Etudiant)
+[2026-04-18 03:28:15] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-18 03:28:15] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-18 03:28:33] [INFO] Réservation annulée - ID: 13
+[2026-04-18 03:28:39] [INFO] Réservation annulée - ID: 18
+[2026-04-18 03:28:50] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-18 03:28:50] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-18 03:30:28] [INFO] Connexion réussie: Hana MAKHLOUF (Etudiant)
+[2026-04-18 03:30:32] [ERROR] Erreur ExecuteStoredProcedure
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (6, 6).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+[2026-04-18 03:30:32] [ERROR] Erreur lors de la création d'une réservation
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (6, 6).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+[2026-04-18 03:30:32] [ERROR] Erreur lors de la réservation d'un repas
+Violation of UNIQUE KEY constraint 'UC_UneReservationParJour'. Cannot insert duplicate key in object 'dbo.Reservation'. The duplicate key value is (6, 6).
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, SqlDataReader ds)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean asyncWrite, String method)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, Boolean sendToPipe, Int32 timeout, Boolean asyncWrite, String methodName)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at RestaurantIHEC.DAL.DataAccessBase.ExecuteStoredProcedure(String procedureName, List`1 parameters) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\DataAccessBase.cs:line 79
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 32
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-18 03:30:36] [ERROR] Erreur lors de la création d'une réservation
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+[2026-04-18 03:30:36] [ERROR] Erreur lors de la réservation d'un repas
+La réservation n'a pas pu être validée. Veuillez vérifier que vous n'avez pas déjà réservé ce jour ou qu'il reste suffisamment de places disponibles.
+   at RestaurantIHEC.DAL.ReservationRepository.Create(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\DAL\ReservationRepository.cs:line 36
+   at RestaurantIHEC.BLL.ReservationService.ReserverRepas(Int32 utilisateurId, Int32 menuId) in C:\Users\Raouf\Documents\ihec\PROJET_RESTAURANT_IHEC\SourceCode\BLL\ReservationService.cs:line 56
+[2026-04-18 03:38:30] [INFO] Connexion réussie: Amira FATHALLAH (Personnel)

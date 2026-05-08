@@ -1,0 +1,63 @@
+<Window x:Class="RestaurantIHEC.Dialogs.ModifierUtilisateurDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Modifier un utilisateur"
+        Height="400" Width="500"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="White">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Titre -->
+        <TextBlock Grid.Row="0"
+                  Text="Modifier les informations utilisateur"
+                  FontSize="16"
+                  FontWeight="Bold"
+                  Foreground="#333"
+                  Margin="0,0,0,20"/>
+
+        <!-- ID (lecture seule) -->
+        <TextBlock Grid.Row="1" Text="ID" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="IdTextBox" Grid.Row="2" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" IsReadOnly="True" Background="#F5F5F5" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Nom -->
+        <TextBlock Grid.Row="3" Text="Prénom *" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="PrenomTextBox" Grid.Row="4" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Prénom -->
+        <TextBlock Grid.Row="5" Text="Nom *" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="NomTextBox" Grid.Row="6" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Email -->
+        <TextBlock Grid.Row="7" Text="Email" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="EmailTextBox" Grid.Row="8" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" IsReadOnly="True" Background="#F5F5F5" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Rôle -->
+        <TextBlock Grid.Row="9" Text="Rôle" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="RoleTextBox" Grid.Row="10" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" IsReadOnly="True" Background="#F5F5F5" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Mot de passe -->
+        <TextBlock Grid.Row="11" Text="Mot de passe (Hash)" FontSize="12" Foreground="#666" Margin="0,0,0,5"/>
+        <TextBox x:Name="PasswordTextBox" Grid.Row="12" Height="35" Padding="10" FontSize="12" Margin="0,0,0,15" IsReadOnly="True" Background="#F5F5F5" BorderThickness="1" BorderBrush="#DDD"/>
+
+        <!-- Boutons -->
+        <StackPanel Grid.Row="14" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Name="SaveButton" Content="Enregistrer" Click="SaveButton_Click" 
+                   Height="35" Padding="20,0" Background="#2196F3" Foreground="White" BorderThickness="0" FontSize="12" FontWeight="SemiBold" Cursor="Hand"/>
+            <Button Name="CancelButton" Content="Annuler" IsCancel="True"
+                   Height="35" Padding="20,0" Background="#999999" Foreground="White" BorderThickness="0" FontSize="12" FontWeight="SemiBold" Cursor="Hand"/>
+        </StackPanel>
+    </Grid>
+</Window>
